@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Environment Variables - VERY IMPORTANT
+.env
+
+# TypeScript build output
+dist/
+
+# Logs
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
